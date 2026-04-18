@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://france-pressing-toulon.fr/sitemap.xml

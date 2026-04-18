@@ -1,0 +1,9 @@
+.ace/
+.vercel/
+.DS_Store
+node_modules/
+*.log
+.env
+.env.local
+
+.superpowers
